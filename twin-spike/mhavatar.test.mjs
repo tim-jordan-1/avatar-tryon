@@ -34,8 +34,8 @@ const rig = { skel: JSON.parse(await get('rigs/default.mhskel')), weights: JSON.
 const PROFILES = {
   'average man': [{ height: 178, chest: 100, waist: 86, hip: 100, shoulder: 46 }, 'male'],
   'average woman': [{ height: 163, chest: 92, waist: 74, hip: 100, shoulder: 39 }, 'female'],
-  // The user: 175 cm and male, the rest set to an average 25-year-old man (the average man scaled to 175 cm).
-  'user, 175 cm man': [{ height: 175, chest: 98, waist: 84, hip: 98, shoulder: 45 }, 'male'],
+  // A 175 cm man, the rest set to an average 25-year-old man (the average man scaled to 175 cm).
+  '175 cm man': [{ height: 175, chest: 98, waist: 84, hip: 98, shoulder: 45 }, 'male'],
 };
 
 for (const [name, [input, sex]] of Object.entries(PROFILES)) {

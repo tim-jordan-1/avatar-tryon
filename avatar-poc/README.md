@@ -20,7 +20,7 @@ The page has no build step and no dependencies to install. Three.js r170 loads f
 The tests need Node 20 or later. They use the built-in `node:test` runner.
 
 ```bash
-node --test avatar-poc/
+node --test avatar-poc/*.test.mjs
 ```
 
 The tests build four body profiles and check three things:

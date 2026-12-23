@@ -9,7 +9,7 @@ The code is plain ES modules with no dependencies. It runs in the browser and in
 The tests need Node 20 or later. They use the built-in `node:test` runner.
 
 ```bash
-node --test fit-map/
+node --test fit-map/*.test.mjs
 ```
 
 The tests read five real charts from `fixtures/`: the men's charts of Nike tops, Nike bottoms, ASOS and Lululemon, and the women's chart of Cotton On. They compare the parsed ranges with values read by hand from the tables. They also test both table layouts, the table types, the AU size aliases, the widening of single values and the four fit results. The last test is the size pick for a man who is 178 cm tall, with chest 100, waist 86 and hip 100.

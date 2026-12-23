@@ -19,7 +19,7 @@ The avatar is a default man (178 cm, chest 100 cm) with the arms hanging 14° fr
 ## Test it
 
 ```bash
-node --test cloth-spike/ twin-spike/
+node --test cloth-spike/*.test.mjs twin-spike/*.test.mjs
 ```
 
 `twin-spike/mhavatar.test.mjs` downloads the MakeHuman files once into the system temp folder. For an average man and an average woman it checks the tape on the rigged body (within 1.5 cm of the inputs), the skeleton and skin weights, the torso rings, and the shirt on that body (chest girth, and no vertex inside the body at rest).
@@ -67,7 +67,7 @@ The exact test (`insideTester` in `shirt.js`) uses ray parity. A ray from the po
 
 ### Cotton tee, 2026-10-27
 
-User profile (175 cm man, chest 98, waist 84, hip 98, shoulder 45), cotton jersey 180 gsm, shirt chest 108 cm (the page default, chest + 10 cm), 10 s per run, headless Chrome with SwiftShader, `?height=175&chest=98&waist=84&hip=98&shoulder=45&sex=male`.
+A 175 cm man (chest 98, waist 84, hip 98, shoulder 45), cotton jersey 180 gsm, shirt chest 108 cm (the page default, chest + 10 cm), 10 s per run, headless Chrome with SwiftShader, `?height=175&chest=98&waist=84&hip=98&shoulder=45&sex=male`.
 
 | Measure | Before | After |
 |---|---|---|

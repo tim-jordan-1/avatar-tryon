@@ -32,7 +32,7 @@ A test needs a face with a known answer. So the page uses a 3D head scan in plac
 The frame picker has unit tests:
 
 ```bash
-node --test sweep-spike/
+node --test sweep-spike/*.test.mjs
 ```
 
 ## Results

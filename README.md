@@ -11,11 +11,14 @@ Avatar Try-On is a Chrome extension. It shows how a t-shirt from the shop page y
 | `avatar-poc/` | The skeleton, the measurement checks and the animation. |
 | `twin-spike/` | The MakeHuman body fit and the face photo head. |
 | `fit-map/` | Size chart parsing and the fit result for each size. |
+| `sweep-spike/` | The one-sweep face scan: the sharpest photo for each step of one head turn. |
 | `example-shop/` | A demo product page for testing. |
 | `ui-mockups/` | Design mockups and screenshots. |
 | `docs/` | The GitHub Pages site, with the privacy policy. |
 
 Each folder has its own README.
+
+`next-steps.md` holds the open steps, in order, and the decisions so far. `feasibility.md` is the first study, and `gamify-options.md` compares the animation options. `CLAUDE.md` has the working rules for coding agents.
 
 ## Build and test
 
@@ -26,7 +29,7 @@ node extension/build.mjs
 ```
 
 ```bash
-node --test cloth-spike/ twin-spike/ avatar-poc/ fit-map/ extension/
+node --test */*.test.mjs
 ```
 
 To load the extension, read `extension/README.md`. To make the Chrome Web Store zip, run `node extension/build.mjs --release`.

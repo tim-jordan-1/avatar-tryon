@@ -19,7 +19,7 @@ The avatar is a default man (178 cm, chest 100 cm) with the arms hanging 14° fr
 ## Test it
 
 ```bash
-node --test cloth-spike/ twin-spike/
+node --test cloth-spike/*.test.mjs twin-spike/*.test.mjs
 ```
 
 `twin-spike/mhavatar.test.mjs` downloads the MakeHuman files once into the system temp folder. For an average man and an average woman it checks the tape on the rigged body (within 1.5 cm of the inputs), the skeleton and skin weights, the torso rings, and the shirt on that body (chest girth, and no vertex inside the body at rest).

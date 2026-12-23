@@ -34,7 +34,7 @@ Put your own photos in `.private/`. Git ignores that folder.
 ## Test it
 
 ```bash
-node --test twin-spike/
+node --test twin-spike/*.test.mjs
 ```
 
 The tests check that the alignment recovers a known rotation, scale and shift exactly, and that the fusion recovers a 55° head turn within 1.5° from noisy points. They also check the hair rules on synthetic masks (short dark brown, neck-length black, long blonde, no hair), and that one outlier photo cannot decide the length.

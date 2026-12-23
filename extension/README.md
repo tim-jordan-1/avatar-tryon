@@ -103,7 +103,7 @@ Checked as a plain page in a browser, not as a loaded extension:
 - With the sample photos stored, the panel builds the photo twin: the head textured from the photos and the body in the measured skin tone, skinned to the same skeleton. Over a 5 s walk, 0.1% of the cloth vertices go inside the body.
 - If the avatar cannot be built (for example, a model file fails to load), the panel says why instead of staying empty. The fit table still works.
 - Face photos, as a plain page: the three samples in `twin-spike/samples/` give the analysis table (short dark brown hair, skin tone), and the built panel makes no request outside `localhost`. A fake camera (a canvas stream cycling through the samples) takes the front photo and both sides, in either side order, and puts each in the right slot.
-- `node --test extension/` tests the yaw, the steady-pose state machine, the hints and the side labelling.
+- `node --test extension/*.test.mjs` tests the yaw, the steady-pose state machine, the hints and the side labelling.
 - With the Cotton On size guide (`../fit-map/fixtures/cottonon.html`) in place of the example page, the panel reads 9 sizes. For the default man, it recommends L. Each size chip shows the AU size under the letter, from "AU 2" under 4XS to "AU 18" under 2XL. A size label or a JSON-LD material that contains HTML shows as plain text, and its markup does not run.
 - With the rows of an H&M men's tee size guide from hm.com/en_au, the chips show H&M's AU sizes, such as "AU 38R-40R" under M. These chips are wider, so the 7 sizes take 3 rows at a panel width of 360 px.
 

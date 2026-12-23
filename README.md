@@ -16,7 +16,7 @@ Avatar Try-On is a Chrome extension. It shows how a t-shirt from the shop page y
 | `ui-mockups/` | Design mockups and screenshots. |
 | `docs/` | The GitHub Pages site, with the privacy policy. |
 
-Each folder has its own README.
+Each code folder has its own README.
 
 `next-steps.md` holds the open steps, in order, and the decisions so far. `feasibility.md` is the first study, and `gamify-options.md` compares the animation options. `CLAUDE.md` has the working rules for coding agents.
 
@@ -32,7 +32,7 @@ node extension/build.mjs
 node --test */*.test.mjs
 ```
 
-To load the extension, read `extension/README.md`. To make the Chrome Web Store zip, run `node extension/build.mjs --release`.
+To load the extension, read `extension/README.md`. To make the Chrome Web Store zip, run `node extension/build.mjs --release`. It needs the `zip` command.
 
 ## Links
 

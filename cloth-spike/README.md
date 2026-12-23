@@ -67,7 +67,7 @@ The exact test (`insideTester` in `shirt.js`) uses ray parity. A ray from the po
 
 ### Cotton tee, 2026-10-27
 
-User profile (175 cm man, chest 98, waist 84, hip 98, shoulder 45), cotton jersey 180 gsm, shirt chest 108 cm (the page default, chest + 10 cm), 10 s per run, headless Chrome with SwiftShader, `?height=175&chest=98&waist=84&hip=98&shoulder=45&sex=male`.
+A 175 cm man (chest 98, waist 84, hip 98, shoulder 45), cotton jersey 180 gsm, shirt chest 108 cm (the page default, chest + 10 cm), 10 s per run, headless Chrome with SwiftShader, `?height=175&chest=98&waist=84&hip=98&shoulder=45&sex=male`.
 
 | Measure | Before | After |
 |---|---|---|

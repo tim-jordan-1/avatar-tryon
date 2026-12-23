@@ -2,11 +2,11 @@
 
 Avatar Try-On builds a 3D avatar of the shopper from their tape measurements, so they can try on clothes from a shopping website and see the fit from every angle before they buy. The avatar is rigged and animated, and the garment moves with it, driven by the fabric data on the product page. It ships as a Chrome extension that does all its work on the device.
 
-The proof of concept (PoC) was done when it had three things:
+The proof of concept (PoC) is done when it has three things:
 
 - a measurement-accurate avatar in the browser: built, with a 2.5% mean weight error on 3,038 ANSUR II people
-- a size-chart fit map on real garments
-- one garment that drapes and moves on the avatar
+- a size-chart fit map that is right on real garments: the fit map reads real shop size charts, but it is not yet checked against garments that someone has worn and measured (`feasibility.md` suggests ten)
+- one garment that drapes and moves on the avatar: built, a t-shirt
 
 ## Who
 
@@ -28,7 +28,7 @@ Solo project.
 | GitHub Pages site and privacy policy | `docs/` |
 | Next steps, in order, and the decisions so far | `next-steps.md` |
 
-`README.md` has the build and test commands. Each folder has its own README.
+`README.md` has the build and test commands. Each code folder has its own README.
 
 ## Working rules
 
